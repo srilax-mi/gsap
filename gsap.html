@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Eleganza Boutique</title>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #fff8f0;
+      color: #333;
+      overflow-x: hidden;
+    }
+
+    header {
+      background-color: #fff;
+      padding: 20px 40px;
+      text-align: center;
+      font-size: 2.5rem;
+      font-weight: bold;
+      color: #b76e79;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .hero {
+      height: 100vh;
+      background: linear-gradient(to right, #f7d9c4, #fff);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 10%;
+      overflow: hidden;
+    }
+
+    .hero-text {
+      max-width: 500px;
+    }
+
+    .hero-text h1 {
+      font-size: 3.5rem;
+      color: #b76e79;
+      margin: 0;
+    }
+
+    .hero-text p {
+      font-size: 1.2rem;
+      margin-top: 20px;
+    }
+
+    .hero img {
+      width: 450px;
+      max-width: 45%;
+      border-radius: 20px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    }
+
+    .products {
+      padding: 100px 40px;
+      background-color: #fef6f2;
+      text-align: center;
+    }
+
+    .products h2 {
+      font-size: 2.8rem;
+      color: #b76e79;
+      margin-bottom: 40px;
+    }
+
+    .product-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 40px;
+    }
+
+    .product {
+      background-color: white;
+      border-radius: 15px;
+      padding: 20px;
+      width: 260px;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .product:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    }
+
+    .product img {
+      width: 100%;
+      border-radius: 10px;
+      object-fit: cover;
+    }
+
+    .product h3 {
+      margin-top: 15px;
+      font-size: 1.2rem;
+      color: #b76e79;
+    }
+
+    .about {
+      background-color: #fff;
+      padding: 100px 40px;
+      text-align: center;
+    }
+
+    .about h2 {
+      font-size: 2.8rem;
+      color: #b76e79;
+    }
+
+    .about p {
+      max-width: 700px;
+      margin: 30px auto;
+      font-size: 1.1rem;
+      line-height: 1.6;
+    }
+
+    footer {
+      background-color: #f7d9c4;
+      text-align: center;
+      padding: 30px;
+      font-size: 1rem;
+      color: #333;
+    }
+
+    @media (max-width: 768px) {
+      .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding-top: 60px;
+      }
+
+      .hero img {
+        max-width: 80%;
+      }
+
+      .hero-text h1 {
+        font-size: 2.5rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>Eleganza Boutique</header>
+
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Style that Speaks</h1>
+      <p>Discover our curated collection of elegant and modern fashion. Elevate your wardrobe with timeless pieces.</p>
+    </div>
+    <img src="https://media.istockphoto.com/id/1551429258/photo/modern-fashion-shop-3d-rendering.jpg?s=612x612&w=0&k=20&c=7DiHR8i1BC1pG2d4eaI_2IHwFtGgRYrwUOAa6kJot4g=" alt="Boutique Hero Image" />
+  </section>
+
+  <section class="products">
+    <h2>New Arrivals</h2>
+    <div class="product-grid">
+      <div class="product">
+        <img src="https://boogzelclothing.com/cdn/shop/files/Princess-Mood-Floral-Dress-Boogzel-Clothing-4_800x.jpg?v=1693105125" alt="Product 1" />
+        <h3>Floral Dress</h3>
+      </div>
+      <div class="product">
+        <img src="https://m.media-amazon.com/images/I/618mRCnOPmL._UY1000_.jpg" alt="Product 2" />
+        <h3>Evening Gown</h3>
+      </div>
+      <div class="product">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQp-dzPOPbxvGTxg_Mo9beIKXY3IbBPJ4Na5Q&s" alt="Product 3" />
+        <h3>Casual Chic</h3>
+      </div>
+    </div>
+  </section>
+
+  <section class="about">
+    <h2>About Us</h2>
+    <p>Eleganza Boutique brings you unique fashion pieces that blend tradition with contemporary style. We believe in empowering individuals through what they wear, and every dress we sell tells a story of elegance, confidence, and creativity.</p>
+  </section>
+
+  <footer>
+    © 2025 Eleganza Boutique. All rights reserved.
+  </footer>
+
+  <script>
+    gsap.registerPlugin(ScrollTrigger);
+
+    // Header animation
+    gsap.from("header", {
+      y: -100,
+      opacity: 0,
+      duration: 1,
+      ease: "power2.out"
+    });
+
+    // Hero text and image
+    gsap.from(".hero-text h1", {
+      opacity: 0,
+      x: -100,
+      duration: 1.2,
+      ease: "power2.out"
+    });
+
+    gsap.from(".hero-text p", {
+      opacity: 0,
+      x: -100,
+      delay: 0.3,
+      duration: 1.2,
+      ease: "power2.out"
+    });
+
+    gsap.from(".hero img", {
+      opacity: 0,
+      x: 100,
+      delay: 0.5,
+      duration: 1.2,
+      ease: "power2.out"
+    });
+
+    // Scroll-triggered product animation
+    gsap.from(".product", {
+      scrollTrigger: {
+        trigger: ".products",
+        start: "top 85%"
+      },
+      opacity: 0,
+      y: 50,
+      scale: 0.95,
+      stagger: 0.2,
+      duration: 1.2,
+      ease: "power2.out"
+    });
+
+    // About section
+    gsap.from(".about h2", {
+      scrollTrigger: {
+        trigger: ".about",
+        start: "top 85%"
+      },
+      y: -50,
+      opacity: 0,
+      duration: 1.2,
+      ease: "power2.out"
+    });
+
+    gsap.from(".about p", {
+      scrollTrigger: {
+        trigger: ".about",
+        start: "top 85%"
+      },
+      y: 50,
+      opacity: 0,
+      delay: 0.3,
+      duration: 1.2,
+      ease: "power2.out"
+    });
+
+    // Footer entrance
+    gsap.from("footer", {
+      scrollTrigger: {
+        trigger: "footer",
+        start: "top 90%"
+      },
+      opacity: 0,
+      y: 50,
+      duration: 1,
+      ease: "power2.out"
+    });
+  </script>
+</body>
+</html>
